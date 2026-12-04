@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T07:45+00:00",
+  "checked_at": "2026-12-04T09:32+00:00",
   "config": {
     "origins": "JFK,ORD,IAD,SFO,LAX",
     "dests": "HND,NRT",
@@ -43,7 +43,5 @@
       "booking": "Virgin: book now"
     }
   ],
-  "new_this_run": [
-    "2027-04-07|SFO|NRT"
-  ]
+  "new_this_run": []
 }
