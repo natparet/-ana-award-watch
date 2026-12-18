@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T09:03+00:00",
+  "checked_at": "2026-12-18T09:59+00:00",
   "config": {
     "origins": "JFK,ORD,IAD,SFO,LAX",
     "dests": "HND,NRT",
@@ -30,6 +30,19 @@
   "raw_rows": 40000,
   "results": [
     {
+      "date": "2027-04-01",
+      "origin": "SFO",
+      "dest": "NRT",
+      "seats": 0,
+      "nonstop": true,
+      "programs": [
+        "united"
+      ],
+      "updated": "2026-12-18T09:45:25.799358Z",
+      "direction": "out",
+      "booking": "Virgin: book now"
+    },
+    {
       "date": "2027-04-02",
       "origin": "ORD",
       "dest": "HND",
@@ -41,7 +54,23 @@
       "updated": "2026-12-18T05:59:54.201855Z",
       "direction": "out",
       "booking": "Virgin: book now"
+    },
+    {
+      "date": "2027-04-13",
+      "origin": "NRT",
+      "dest": "SFO",
+      "seats": 0,
+      "nonstop": true,
+      "programs": [
+        "united"
+      ],
+      "updated": "2026-12-18T09:45:39.888817Z",
+      "direction": "return",
+      "booking": "Virgin: book now"
     }
   ],
-  "new_this_run": []
+  "new_this_run": [
+    "2027-04-01|SFO|NRT",
+    "2027-04-13|NRT|SFO"
+  ]
 }
