@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T05:56+00:00",
+  "checked_at": "2026-12-18T07:23+00:00",
   "config": {
     "origins": "JFK,ORD,IAD,SFO,LAX",
     "dests": "HND,NRT",
@@ -28,6 +28,22 @@
     ]
   },
   "raw_rows": 40000,
-  "results": [],
-  "new_this_run": []
+  "results": [
+    {
+      "date": "2027-04-02",
+      "origin": "ORD",
+      "dest": "HND",
+      "seats": 0,
+      "nonstop": true,
+      "programs": [
+        "united"
+      ],
+      "updated": "2026-12-18T05:59:54.201855Z",
+      "direction": "out",
+      "booking": "Virgin: book now"
+    }
+  ],
+  "new_this_run": [
+    "2027-04-02|ORD|HND"
+  ]
 }
